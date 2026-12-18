@@ -1,0 +1,5 @@
+Date,Type,Confirmation Code,Reference Code,Listing ID,Listing,Start Date,End Date,Currency,Rent,Cleaning Fee,Host Service Fee,Pass Through Taxes,Amount,Paid Out,Recipient
+2026-12-03,Payout,,AB-2026-1203,,,,,USD,,,,,,929.50,Co-host
+2026-12-03,Reservation,HM-DEC-101,,810001,"Ocean Walk Villa, Miami",2026-11-28,2026-12-03,USD,1000.00,100.00,-170.50,0,929.50,,Co-host
+2026-12-15,Payout,,AB-2026-1215,,,,,USD,,,,,,845.00,Co-host
+2026-12-15,Reservation,HM-DEC-102,,810001,"Ocean Walk Villa, Miami",2026-12-10,2026-12-15,USD,1000.00,0.00,-155.00,0,845.00,,Co-host
