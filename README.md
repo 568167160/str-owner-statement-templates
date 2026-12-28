@@ -98,7 +98,7 @@ When a guest checks in on **Nov 28** and checks out on **Dec 3** (**5 nights tot
 The free browser-local tools and optional multi-property workspace at **[CohostStatements](https://cohoststatements.com)** support:
 - **10 single-property currencies:** `USD`, `CAD`, `GBP`, `AUD`, `EUR`, `NZD`, `CHF`, `MXN`, plus zero-decimal **`JPY (¥)`** and **`KRW (₩)`**
 - **8 languages (UI, guides & PDFs):** English, Español, Français, Deutsch, 简体中文, 日本語, 한국어, Русский
-- **Transparent pricing:** Free `$0/mo` browser-local tools & 1-property CSV PDF calculator (no login) · Optional paid workspace for multi-property history, shareable owner links & receipts starting at `$29/mo` (5 properties), `$59/mo` (15 properties), `$99/mo` (40 properties).
+- **Transparent pricing:** Free `$0/mo` browser-local tools & 1-property CSV PDF calculator (no login) · Optional paid workspace for multi-property history, shareable owner links & receipts starting at `$9/mo` (5 properties), `$19/mo` (15 properties), `$29/mo` (40 properties).
 
 ---
 
